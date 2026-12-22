@@ -1,9 +1,26 @@
 {
   "name": "video-script-skills",
-  "version": "1.0.0",
-  "description": "Claude Code skills for short videos (Reels, Shorts, TikToks): story-first scripts with a beat sheet and scorecard for any format (video-script), and natural spoken dialogue, voiceover and simple subtitles for TTS voices in any language, with a built-in Tamil / Tanglish pack and a lint (video-dialogue).",
-  "author": { "name": "EDEDIN Solutions" },
+  "version": "1.1.0",
+  "description": "Claude Code skills for short videos (Reels, Shorts, TikToks): story-first scripts with a beat sheet and scorecard for any format (video-script), and natural spoken dialogue, voiceover and simple subtitles for TTS voices in any language, with a built-in Tamil / Tanglish pack and a lint (video-dialogue). Plus video-cartoon: 3D cartoon videos in code (Remotion + three.js), one shared world for every video.",
+  "author": {
+    "name": "EDEDIN Solutions"
+  },
   "repository": "https://github.com/EDEDIN-Solutions/video-script-skills",
   "license": "MIT",
-  "keywords": ["video", "script", "reels", "shorts", "tiktok", "dialogue", "voiceover", "subtitles", "elevenlabs", "tamil", "tanglish"]
+  "keywords": [
+    "video",
+    "script",
+    "reels",
+    "shorts",
+    "tiktok",
+    "dialogue",
+    "voiceover",
+    "subtitles",
+    "elevenlabs",
+    "tamil",
+    "tanglish",
+    "cartoon",
+    "3d",
+    "remotion"
+  ]
 }

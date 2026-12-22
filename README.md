@@ -1,13 +1,14 @@
 # Video script skills for Claude Code
 
-Two [Claude Code](https://claude.com/claude-code) skills for writing short videos (Instagram Reels,
-Facebook Reels, YouTube Shorts, TikTok): first the story, then the lines. Built and tested while making
+Three [Claude Code](https://claude.com/claude-code) skills for making short videos (Instagram Reels,
+Facebook Reels, YouTube Shorts, TikTok): first the story, then the lines, then a 3D cartoon. Built and tested while making
 real short videos every day, then made general for any creator, format and language.
 
 | Skill | What it does |
 | --- | --- |
 | **video-script** | Fixes the story before the lines: the core message, the hook and 5-7 s build-up, the story loop (stakes, big question, head fake, re-hooks), the format's engine, a timed beat sheet, and a 15-row scorecard. Covers skits, explainers and tutorials, talking heads, news, product demos and ads, short stories and dubsmash. Includes what Instagram and Facebook reward (stop, stay, finish, send) and an audit mode for scripts you already have. |
 | **video-dialogue** | Writes and fixes the spoken lines (dialogue, voiceover, talking points) so they sound like real people, not a textbook or a translation app. Lines can be made ready for a TTS voice such as ElevenLabs, each with a simple English subtitle. Language packs hold the details: **Tamil / Tanglish** is built in, and a template lets you add Hindi / Hinglish or any other. A lint script checks the mechanics. |
+| **video-cartoon** | Builds 3D cartoon videos in code with [Remotion](https://www.remotion.dev) and three.js, no AI video tool. First one world (people, places, light) that every video shares, then vertical videos with camera shots, talking characters, subtitles, ElevenLabs voices, sound effects and music. Comes with a small kit and a finished example. Needs Node.js 18+, and an ElevenLabs plan if you want voices. |
 
 ## Install
 
@@ -30,7 +31,7 @@ cp -r video-script-skills/skills/* ~/.claude/skills/        # for all projects
 
 Just ask: "write a 30 second script about ...", "make this funnier", "why will people watch till the end?",
 "make this Tamil sound natural", "fix the dialogue", "write the subtitles". Or call them by name:
-`/video-script`, `/video-dialogue`.
+`/video-script`, `/video-dialogue`, `/video-cartoon`.
 
 Make them yours:
 
@@ -52,7 +53,7 @@ python3 skills/video-dialogue/scripts/lint_dialogue.py script.txt --lang other  
 python3 skills/video-dialogue/scripts/test_lint_dialogue.py
 ```
 
-Python 3.9+, no extra packages, no network calls.
+Python 3.9+, no extra packages, no network calls. (Only `video-cartoon`'s voice script goes online: it sends your lines to ElevenLabs.)
 
 ## Notes
 
