@@ -1,0 +1,11 @@
+{
+  "name": "video-script-skills",
+  "owner": { "name": "EDEDIN Solutions" },
+  "plugins": [
+    {
+      "name": "video-script-skills",
+      "source": "./",
+      "description": "video-script (story, beat sheet and scorecard for any short video) and video-dialogue (natural lines, voiceover and subtitles in any language, Tamil pack built in, plus a lint)."
+    }
+  ]
+}

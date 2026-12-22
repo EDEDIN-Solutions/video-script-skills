@@ -1,0 +1,7 @@
+{
+  "_note": "Example emotion tags. The lint checks that every [emotion] in a script is listed here.",
+  "emotions": {
+    "normal": {}, "calm": {}, "happy": {}, "panic": {}, "shock": {}, "scared": {}, "angry": {},
+    "sad": {}, "sarcastic": {}, "deadpan": {}, "frustrated": {}, "pleading": {}, "laugh": {}, "sobs": {}
+  }
+}

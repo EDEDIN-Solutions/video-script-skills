@@ -1,0 +1,11 @@
+{
+  "_note": "Example cast. Each key is a WHO name used in scripts (GUY [panic]: ...). Add your own voice settings per character (voice id, speed...); the lint only reads the keys and _aliases.",
+  "_aliases": { "mom": "amma", "manager": "boss" },
+  "guy": { "name": "Main character, 26, quick and panicky, short bursts" },
+  "friend": { "name": "Best friend, flat and cool, two-word replies, says dude" },
+  "assistant": { "name": "Calm, polite helper (person or AI), asks before acting" },
+  "colleague": { "name": "Teammate, dry and always right" },
+  "boss": { "name": "The manager, 'Quick call?' at 9 PM" },
+  "amma": { "name": "His mother, warm, mostly native language, little English" },
+  "narrator": { "name": "Storyteller voice for voiceover" }
+}
