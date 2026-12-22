@@ -27,6 +27,15 @@ cp -r video-script-skills/skills/* ~/.claude/skills/        # for all projects
 # or: cp -r video-script-skills/skills/* <your project>/.claude/skills/
 ```
 
+## What you need
+
+- [Claude Code](https://claude.com/claude-code) with a paid Claude plan.
+- `video-script` and `video-dialogue`: nothing else. (Python 3.9+ only if you want the lint.)
+- `video-cartoon`: **Node.js 18 or newer**. Installing the skill does not install Remotion, React or three.js. The first time you use it,
+  the skill checks what is missing, asks you, and installs it only if you say yes (about 1 GB in your project). [Remotion](https://www.remotion.dev/license) is free
+  for individuals and small companies; bigger companies need a licence.
+- An [ElevenLabs](https://elevenlabs.io) plan, only if you want made voices.
+
 ## Use
 
 Just ask: "write a 30 second script about ...", "make this funnier", "why will people watch till the end?",

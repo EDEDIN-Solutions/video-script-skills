@@ -16,15 +16,42 @@ lines, camera shots and acting.
 
 ## What it needs
 
-- Node.js 18 or newer. Remotion is free for individuals and small companies; bigger companies need a licence. Say so once.
-- Voices: ElevenLabs (the user's own paid plan), or the user's own recordings. Without either, make a silent video with
-  subtitles and say so. The user puts the key in `remotion/.env` themselves. Never read, print or commit it.
+| Need | For | How it gets there |
+| --- | --- | --- |
+| Node.js 18 or newer (npm comes with it) | everything | the user's computer; check it first |
+| Remotion, React, three.js, TypeScript | building and rendering | `npm install` in `remotion/` (the versions are in its `package.json`) |
+| A browser for rendering | stills and videos | Remotion downloads its own once, if it needs one |
+| ElevenLabs paid plan and key | made voices (optional) | the user signs up and puts the key in `remotion/.env` themselves |
+
+No separate ffmpeg is needed: use `npx remotion ffmpeg` and `npx remotion ffprobe`. Remotion is free for individuals and
+small companies; bigger companies need a licence. Say so once.
+
+Without ElevenLabs, use the user's own recordings, or make a silent video with subtitles and say so. Never read, print or
+commit the key.
+
+### Check first, ask, then install
+
+Do this before Step 1, the first time in a project:
+
+1. Check only, change nothing: `node -v`, `npm -v`, and if `remotion/node_modules` exists.
+2. If something is missing, **ask the user in one message**: what is missing, what it is for, where it comes from, and the exact
+   command you would run. For example: "Node.js is missing. Cartoons cannot be made without it. Can I install it with
+   `brew install node`? After that I will run `npm install` in `remotion/` to get Remotion. With its browser that is about 1 GB in this
+   project."
+3. **Install only after a clear yes**, and only what they agreed to. Then check the version again and go on.
+   - macOS: `brew install node` if Homebrew is there. If not, send them to the installer on https://nodejs.org; do not install
+     Homebrew just for this.
+   - Windows: `winget install OpenJS.NodeJS.LTS`, then open a new terminal.
+   - Linux: the system's package manager if it has version 18 or newer, or their version manager (nvm, fnm). `sudo` needs their own password.
+   - An old Node.js: ask before you upgrade it, because other projects may use it.
+4. **If they say no**, do not install anything. Give them the steps to do it themselves, and offer what works without it: the
+   script and the lines.
 
 ## Step 1: set up (once per project)
 
 1. If the project has no `remotion/src/kit/`, copy `template/remotion/` from this skill's folder to `remotion/` in the
    project. Never copy over an existing `remotion/` folder; ask first.
-2. Run `npm install` in `remotion/`, then `npm run check`.
+2. After their yes (see above), run `npm install` in `remotion/`, then `npm run check`.
 
 ## Step 2: build the world (once per page)
 
@@ -71,5 +98,6 @@ Change only what the user asked for, check the stills it touches, and render aga
 
 ## Never
 
+- Install, upgrade or download a program without a yes from the user.
 - Copy a real person's face, or a film's or brand's characters.
 - Say a video is ready before looking at the stills.
