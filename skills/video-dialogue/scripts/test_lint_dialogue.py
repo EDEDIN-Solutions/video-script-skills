@@ -87,6 +87,22 @@ class SimpleEnglish(unittest.TestCase):
         self.assertEqual(L.simple_english("SUB", "If there's an error, I'll send a message to your phone."), [])
 
 
+class Monologue(unittest.TestCase):
+    def rows(self, text):
+        return L.monologue(L.parse(text))
+
+    def test_two_statements_by_one_person(self):
+        self.assertEqual(list(self.rows("SCENE: S1\nGUY: One.\n  SUB: One.\nGUY: Two.\n  SUB: Two.\nMOM: Three.\n  SUB: Three.")), [1])
+
+    def test_one_person_voiceover_passes(self):
+        self.assertEqual(self.rows("GUY: One.\nGUY: Two."), {})
+
+    def test_conversation_question_and_new_scene_pass(self):
+        self.assertEqual(self.rows("GUY: One.\nMOM: Two.\nGUY: Three."), {})
+        self.assertEqual(self.rows("GUY: One?\nGUY: Two.\nMOM: Three."), {})
+        self.assertEqual(self.rows("SCENE: S1\nGUY: One.\nSCENE: S2\nGUY: Two.\nMOM: Three."), {})
+
+
 class ViewerText(unittest.TestCase):
     def test_quoted_text_only(self):
         self.assertEqual(L.viewer_text('NotifyCard "Claude: weekly limit reset. Back!" (notify.wav)'),

@@ -47,6 +47,8 @@ thing. Nothing in a later beat needs something the viewer never saw or heard.
 - **Each line is a reply.** It answers, reacts to or pushes back on the line before it, or
   on what just happened on screen. A character speaks because of what they just heard or
   saw, never to explain something to the audience.
+- **Each line is a complete spoken sentence.** It says who does what, with the right endings, in the order people
+  say it. A short reaction ("What?!") is fine; half a sentence or a list of words isn't.
 - **One idea and one emotion per line.** If the mood changes, split it. Under ~12 words.
 - **Who says what is clear.** The viewer always knows whose side a character is on. If
   a line could be read as praise or as a complaint, rewrite it until there's only one way to hear it.
@@ -79,10 +81,22 @@ Write the SUB only after the Tamil is final, from what the Tamil means. Follow
 
 ## 6. The line table (show this before saving or generating voices)
 
-| # | Who [emotion] | Tamil line | Literally says | Why it follows the line before | SUB |
+| # | Who [emotion] | Tamil line | Literally says | Picks up from the line before | SUB |
 | --- | --- | --- | --- | --- | --- |
 
-Any row with a weak or empty "why it follows" gets rewritten or gets a bridging line in front of it.
+**"Picks up" quotes the words on both sides:** "Did you eat my cake?" → "I ate only half". On a new scene
+or a silent action, name what the character just saw. A description ("starts showing it", "explains the plan") is not
+a link, because any line can be given one.
+
+**Then a separate pass, two lines at a time.** Rewrite the pair, usually as question and answer, or add a bridging line, when:
+
+- the second line doesn't answer, question or push back on the first
+- the two lines could swap places and nothing breaks
+- one person makes two statements in a row (a one-person voiceover is fine: each line only has to follow from the last)
+
+Weak: "I kept a cake in the fridge." / "I am hungry today."
+Better: "Who ate the cake in my fridge?!" / "Your cake? It had no name on it!"
+
 Then read the whole script top to bottom as one conversation, out loud in your head, as
 each character. Ask: would a non-technical relative follow it and laugh? Does the end pay
 off what the hook promised? Then run the lint, and only then save.

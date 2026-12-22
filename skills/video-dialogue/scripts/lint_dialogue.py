@@ -128,8 +128,10 @@ def load(cast: Path):
 
 
 def parse(text: str):
-    rows, cur = [], None
+    rows, cur, scene = [], None, 0
     for n, raw in enumerate(text.splitlines(), 1):
+        if SCENE.match(raw):
+            scene += 1
         if (not raw.strip() or raw.lstrip().startswith("#") or SCENE.match(raw)
                 or DIRECTION.match(raw) or HEADER.match(raw)):
             continue
@@ -143,7 +145,7 @@ def parse(text: str):
             continue
         if m := LINE.match(raw):
             cur = {"n": n, "who": m.group(1), "emo": (m.group(2) or "").strip(),
-                   "text": m.group(3), "sub": None}
+                   "text": m.group(3), "sub": None, "scene": scene}
             rows.append(cur)
         else:
             rows.append({"n": n, "bad": raw})
@@ -226,6 +228,22 @@ def check(row, known_who, known_emo, max_sub_words, script_mode, lang="ta"):
     return err, warn
 
 
+def monologue(rows) -> dict[int, str]:
+    """Rows where one person says a second line in a row in the same scene: often two separate
+    statements instead of a conversation. Only rows that ask nothing count."""
+    out = {}
+    if len({r["who"].lower() for r in rows if "bad" not in r}) < 2:
+        return out  # a one-person voiceover
+    for i in range(1, len(rows)):
+        a, b = rows[i - 1], rows[i]
+        if "bad" in a or "bad" in b or a["who"].lower() != b["who"].lower() or a["scene"] != b["scene"]:
+            continue
+        if "?" in a["text"] or "?" in b["text"]:
+            continue
+        out[i] = "same speaker twice in a row: join the two lines, or let someone ask or react in between"
+    return out
+
+
 QUOTED = re.compile(r'"([^"]+)"|“([^”]+)”')
 COMPONENT = re.compile(r"^[A-Z][a-z]+[A-Z]\w*")  # NotifyCard, ScreenshotCard, ... (build notes)
 
@@ -276,8 +294,11 @@ def main():
     rows = parse(text)
     script_mode = bool(re.search(r"^\s+SUB:", text, re.M))
     n_err = n_warn = 0
+    alone = monologue(rows) if script_mode else {}
     for i, row in enumerate(rows, 1):
         err, warn = check(row, known_who, known_emo, a.max_sub_words, script_mode, a.lang)
+        if i - 1 in alone:
+            warn.append(alone[i - 1])
         if not (err or warn):
             continue
         label = row.get("who", "?").upper()
