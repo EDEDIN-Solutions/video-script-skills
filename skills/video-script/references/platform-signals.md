@@ -38,15 +38,15 @@ The core fact or pain stays in. Only the order changes.
 
 | Time | Show | Why |
 | --- | --- | --- |
-| 0-1 s | The emotion, result, number or conflict | Stops the thumb |
-| 1-3 s | A question / open loop | They want the answer |
-| 3-7 s | The core fact or problem, clear | They know what it's about |
+| 0-1 s | The opening action, with an emotion in it (`visual-hook.md`) | Stops the thumb |
+| 1-3 s | The scene starts to reveal itself: a question opens | They want the answer |
+| 3-7 s | The reveal: the core fact or problem gets clear | They know what it's about |
 | 7-14 s | It gets worse, step by step | They stay |
 | 14-22 s | A small payoff, proof or joke | They trust the ending will pay |
 | 22-32 s | The main payoff or twist | They finish |
 | Last 1 s | A line people quote, or a question | They send or comment |
 
-The times stretch with the reel's length. The order doesn't change. The project's own timings (a title card, an end tag) win.
+The times stretch with the reel's length. The order doesn't change, and the opening takes the time its reveal needs. The project's own timings (a title card, an end tag) win.
 
 Example (an AI comedy skit): 0 s ChatGPT crying, *why?* → 3 s the prompt is for Gemini, *jealousy* → 8 s he writes it
 while crying, *poor thing* → 15 s the output is rejected, *more pain* → 22 s he cries louder, *payoff, send it*.

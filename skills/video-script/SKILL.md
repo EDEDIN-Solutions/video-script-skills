@@ -1,6 +1,6 @@
 ---
 name: video-script
-description: Write, fix or review the story and structure of a short video (15-90 s Reels, Shorts, TikToks) before any lines are written - the core message, the hook and 5-7 s build-up, the story loop (stakes, big question, head fake, re-hooks), the format's engine (a comedy game for skits, value steps for explainers, proof for demos), a timed beat sheet, the ending and the loop back - then score it with a scorecard before showing it. Works for any format (skit, explainer or tutorial, talking head, news, product demo or ad, short story) and any language. Use it whenever a video script, story, beat sheet, hook, episode idea, premise, twist, punchline or ending is drafted, changed or reviewed - "write the script", "make this funnier", "the story doesn't flow", "why will people watch till the end", "improve this video", "plan the next episode". Lines and voiceover are then written with /video-dialogue. Not for captions or analytics.
+description: Write, fix or review the story and structure of a short video (15-90 s Reels, Shorts, TikToks) before any lines are written - the core message, the visual hook made from the idea, the story loop (stakes, big question, head fake, re-hooks), the format's engine (a comedy game for skits, value steps for explainers, proof for demos), a timed beat sheet, the ending and the loop back - then score it with a scorecard before showing it. Works for any format (skit, explainer or tutorial, talking head, news, product demo or ad, short story) and any language. Use it whenever a video script, story, beat sheet, hook, episode idea, premise, twist, punchline or ending is drafted, changed or reviewed - "write the script", "make this funnier", "the story doesn't flow", "why will people watch till the end", "improve this video", "plan the next episode". Lines and voiceover are then written with /video-dialogue. Not for captions or analytics.
 ---
 
 # Video script: story first, lines second
@@ -35,6 +35,7 @@ Then read these references when you reach the step that needs them:
 | `references/formats.md` | Steps 0-3: pick the format and its engine (skit, explainer, talking head, news, demo / ad, story, dubsmash) and the usual length |
 | `references/story-loop.md` | Step 2: stakes, big question, head fake, re-hook, the skeleton |
 | `references/comedy-craft.md` | Step 3 for comedy: the game of the scene, heighten, rule of three, button, callbacks |
+| `references/visual-hook.md` | Step 4: the opening scene, invented from this video's own idea: the action that slowly reveals it, web research for it, the pace and the hook text |
 | `references/hook-lines.md` | Steps 4-5: hook shapes (surprise, mistake, secret, result...) for talking-head, explainer and in-scene hooks, and stacking hook layers |
 | `references/platform-signals.md` | Steps 1, 4 and 6: what Instagram and Facebook reward (stop, stay, finish, send), the time map, one main feeling, clean original video, the ten checks before posting, a caption for both apps, and what to do after posting |
 | `references/retention-fixes.md` | Step 6 and after posting: which part failed (hook, build-up or payoff) from the retention graph, and its three fixes |
@@ -45,7 +46,7 @@ Then read these references when you reach the step that needs them:
 ### 0. Ask first (one message, at most three questions)
 
 If the video's notes or the creator haven't settled them, ask: **the point** (what should the
-viewer feel, learn or do at the end), **the hook** (the problem or promise in frame 1, and any ask the
+viewer feel, learn or do at the end), **the hook** (the opening picture or action, the problem or promise it slowly reveals, and any ask the
 project wants), **the ending** (how the payoff, result or twist lands). Also know the **format** and
 the **length**. If they're settled, say what you took in one line each. Never invent the creator's
 experiences, numbers or results; leave `{{...}}`.
@@ -66,7 +67,7 @@ jealousy, money pain, family pressure, fear, pride... `references/platform-signa
 Every format uses it, not only stories. Write the four parts in one line each:
 
 - **Stakes:** who we root for (a character, the host, or the viewer themselves), what they lose, why now.
-- **Big question:** the one question the viewer wants answered. It opens by 5-7 s and stays
+- **Big question:** the one question the viewer wants answered. It opens when the opening's reveal is complete and stays
   open until the payoff.
 - **Head fake:** what the viewer expects (A), and what really happens (B). B must be fair:
   set up earlier, and true. In an explainer it's the common belief vs the real answer.
@@ -88,15 +89,18 @@ Name what keeps this format moving, in one sentence:
 
 ### 4. Story in plain sentences, then the beat sheet
 
-For the hook, write five options from `references/hook-lines.md` and pick the strongest. Run the pick through the
+**The opening scene first** (`references/visual-hook.md`): from this idea and script, invent the action that slowly reveals the scene.
+There's no standard opening and no fixed timing. Look on the web for similar openings, imagine a few different ones, pick the one that
+only fits this story, then write its hook text. For the line where the problem lands, write five options from `references/hook-lines.md` and pick the strongest. Run the pick through the
 hook ladder in the same file (what the viewer thinks at 0-1, 1-3, 3-6 s...); if one of the first three steps fails, change the hook. Tell the
 video in 5-7 plain sentences, each happening **because of** the one before ("so...", "but..."), no
 jargon, as you'd tell a friend. Then the beat sheet:
 
 | Beat | Time | What happens | Place + shot | Loop part | Engine move | New thing the viewer gets | Sound |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hook | 0-3 s | | | stakes + problem | | | hit on frame 1 |
-| Build-up | 3-7 s | | | big question opens | | | |
+| Visual hook | set by the story | the opening action + hook text | | curiosity | | | a sound on frame 1 |
+| Reveal | set by the story | the scene uncovers itself, bit by bit | | stakes | | | |
+| Problem lands | when the reveal is complete | said and shown clearly | | problem + big question opens | | | the hit |
 | It gets worse / next step | | | | re-hook | heighten 1, 2 / value 2 | | |
 | Head fake / turn | | | | head fake | heighten 3 / the surprise | | riser before it |
 | Payoff | | | | question answered | button / result | | impact |
@@ -106,7 +110,8 @@ The Sound column says where a sound tells the viewer to look or to wait (a riser
 impact on the button). Use the project's own beat names and timings where its docs give them (hook
 text, a title card, an end tag). Every row adds one new thing; if a row adds nothing, cut it.
 Slow build-up is not a slow start: clue, bigger clue, payoff, and the core fact stays in (only the
-order changes). Plan something new on screen about every 2-3 s (a face, the camera, a card, a cut), and
+order changes).
+The opening may be slow, never empty: something always moves, changes or is about to happen. Plan something new on screen about every 2-3 s (a face, the camera, a card, a cut), and
 a short pause just before the punch or reveal (`platform-signals.md`, parts 3 and 6).
 The Place + shot column says where the beat happens and how it's shot, using the places, sets or
 footage the project actually has. A joke or reveal lands on an angle change; a new place gets a short
@@ -135,7 +140,7 @@ the OK. Line wording fixes go to `creator-fixes.md` as `/video-dialogue` says.
 
 When the creator gives a script and asks to improve, audit or check it, don't rewrite from scratch:
 
-1. Find the **weakest part of the hook** (vague problem, late problem, no question).
+1. Find the **weakest part of the hook** (an opening that could fit any video, nothing to discover, problem still unclear after the reveal, no question).
 2. Find **vague claims** and name the concrete detail each needs: who, which file, what number,
    what time, what object ("a lot of changes" → "214 files"; "boss is angry" → "the manager, 9 PM, quick call").
 3. Find **repeated points**: a line that says again what a line or the screen already said.

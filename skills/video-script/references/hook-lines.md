@@ -4,7 +4,7 @@ Grouped by what they do, from a popular "37 hooks to help you stop staring at a 
 and common short-form practice. Each shape works in any format; how it sounds depends on who's speaking.
 
 - **Talking head / explainer:** the creator says it to the viewer.
-- **Skit / story:** a character in the moment says it, inside the situation, never to camera
+- **Skit / story:** a character in the moment says it, from inside the situation; to another character or to camera, never as a presenter
   ("Stay till the end" and "Can I share something with you?" break a scene and sound like an ad).
 
 Use these shapes for the spoken line and the hook text on screen.
@@ -22,7 +22,8 @@ Use these shapes for the spoken line and the hook text on screen.
 
 ## Rules
 
-- The hook names the concrete problem or result. Mood lines and greetings come after, never first.
+- These shapes are for the line where the problem lands (when the reveal is complete). It names the concrete problem or result. The opening itself
+  comes from `visual-hook.md`. No greetings.
 - Give the hook a question the viewer wants answered (see `story-loop.md`, part 2), not just a feeling.
 - Hook on every channel together: the spoken line, the face, the hook text and a sound (see `retention-fixes.md`).
 - Write five hooks for one idea, then pick the strongest. Don't stop at the first.
@@ -56,9 +57,9 @@ thing at each step. A rule of thumb, not platform data.
 
 | Time | The viewer should think | Your job | Fails when |
 | --- | --- | --- | --- |
-| 0-1 s | "What is this?" | Show the emotion or the result | Setup, greeting, or a calm face with no problem |
+| 0-1 s | "What is this?" | Show the opening action and the hook text | A greeting, an empty picture, or an opening that could fit any video |
 | 1-3 s | "Why?" / "How?" | Open the loop, don't answer it | No question, or the hook text gives the answer |
-| 3-6 s | "Oh, I get it... what next?" | Partial reveal: the topic is clear, the ending isn't | Still confusing, or everything is already told |
+| 3-6 s | "Oh, I get it... what next?" | Reveal more: the topic is clear, the ending isn't | Still confusing, or everything is already told |
 | 6-10 s | "It's getting worse" / "there's more to this" | Escalate | The same point said again |
 | 10-15 s | "This is good" | Micro-payoff: a small laugh, proof or answer | Only setup so far, nothing given back |
 | 15 s to the end | "I must send this to someone" | Main payoff | Smaller than the hook promised, or nobody to send it to |
@@ -72,5 +73,5 @@ How to use it:
 3. Check steps 1-2 once more with the sound off.
 4. Show the creator the filled ladder with the scorecard.
 
-The times fit a video of about 32 s. In a longer one the last steps stretch, but the first three stay where they are.
+The times fit a video of about 32 s. In a longer one the last steps stretch, and a slow reveal can stretch the first ones too: the order of the thoughts matters, not the second.
 The project's own beats (a title card, an early ask) sit between steps and must not answer the question.

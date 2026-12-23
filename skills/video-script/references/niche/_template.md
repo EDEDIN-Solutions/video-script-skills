@@ -11,9 +11,9 @@ One line on what the page is: format, language, cast, tone. The project docs win
 
 | Loop part | Where it lives in an episode |
 | --- | --- |
-| Stakes + problem | Frame 1: ... |
-| 3 s surprise | ... |
-| Big question | Open by 5-7 s, then ... (title card?) |
+| Visual hook | Made fresh from each video's idea (`../visual-hook.md`). What this page has for reveals (doors, props, places): ... |
+| Stakes + problem | Lands when the reveal is complete: ... |
+| Big question | Open when the reveal is complete, then ... (title card?) |
 | Heightens | Each character's signature move ... |
 | Head fake | ... |
 | Button | ... then cut |

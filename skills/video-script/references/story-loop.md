@@ -1,11 +1,11 @@
 # The story loop: why people don't skip
 
 Based on "the dopamine addiction loop" (stakes, the big question, the head fake, the re-hook),
-joined with a hook + 5-7 s build-up rule and common short-form practice. Four parts, and great stories run the loop more than once.
+joined with a hook + visual hook rule and common short-form practice. Four parts, and great stories run the loop more than once.
 
 ## 1. Stakes (the viewer has to care first)
 
-Three things, all inside the first 3-5 seconds:
+Three things, given bit by bit, all clear when the opening ends (`visual-hook.md`):
 
 | Part | Ask | Weak | Strong |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ the client) beats a big fake one.
 Give just enough context for one question to pop up in the viewer's head:
 "Will he make the demo?", "What did the app change?", "Who sent that mail?", "Does this trick really work?"
 
-- One question, opened by 5-7 s, answered at the payoff, never earlier.
+- One question, open when the reveal is complete, answered at the payoff, never earlier.
 - Never answer it in the hook text or the build-up.
 - Stakes make them pay attention; the question makes them curious enough to stay.
 - Test: after the build-up, write the question the viewer is asking. If you can't, there isn't one.
@@ -62,7 +62,7 @@ From realskytan's "The perfect scripting structure":
 
 - **Hook:** breaks the pattern of what they were scrolling past (frame 1).
 - **Lead:** carries them to about the 10 s mark. Once they're past it, they rarely scroll off.
-  This is the 5-7 s build-up plus the next beat: don't let the first 10 seconds sag after the title wipe.
+  This is the visual hook plus the next beat: don't let the first 10 seconds sag after the title wipe.
 - **Bodies:** in a skit, each body is one heighten of the game (`comedy-craft.md`); in an explainer, one value
   step; in a demo, one proof. Three bodies, each bigger.
 - **Open loops between bodies:** a short line that promises something worse or stranger is coming,
@@ -79,8 +79,8 @@ Two open loops in a 35-50 s reel is enough; more makes every line a tease.
 
 | Second | The viewer should be thinking |
 | --- | --- |
-| 0-3 | "Oh no, that's bad" (stakes + problem) |
-| 3-7 | "Wait, how will he...?" (the big question) |
+| 0-3 | "What is going on here?" (the opening action) |
+| 3-7 | "Oh no... how will he...?" (the problem lands, the big question) |
 | Middle | "It's getting worse" / "what now?" (re-hooks) |
 | Turn | "I did NOT see that coming" (head fake) |
 | Payoff | "Ha, that's so true" (answer + laugh) |

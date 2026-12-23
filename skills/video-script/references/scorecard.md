@@ -5,9 +5,9 @@ row that stays under 2, say why in one line. Show the table with the script.
 
 | # | Check | 2 = | 0 = |
 | --- | --- | --- | --- |
-| 1 | **Frame 1** | The concrete problem is spoken and on screen in the first line | Greeting, setup, mood line or silence first |
-| 2 | **Stakes** | We know who to root for, what they lose and why now by about 5 s | No clear loss or no clock |
-| 3 | **Big question** | One question open by 5-7 s, not answered until the payoff | No question, or the cards give the answer |
+| 1 | **Visual hook** | The opening is made from this idea and reveals its scene; it makes a stranger curious even with the sound off, and the hook text fits it (`visual-hook.md`) | An opening that could fit any video, a greeting, or an empty start |
+| 2 | **Stakes** | We know who to root for, what they lose and why now once the opening is over | No clear loss or no clock |
+| 3 | **Big question** | The scene reveals itself bit by bit, the problem is clear when the opening ends, and one question stays open until the payoff | No question, or the cards give the answer |
 | 4 | **New thing every beat** | Each beat adds a clue, a problem or a laugh, and something changes on screen about every 2-3 s | A stretch where nothing new happens |
 | 5 | **The engine** | One named engine (`formats.md`): a funny pattern heightened 3 times (skit), value steps that grow (explainer), proof that grows (demo) | Random jokes or tips with no pattern |
 | 6 | **Head fake** | The viewer expects A, gets B, and B was set up earlier | No surprise, or a twist from nowhere |

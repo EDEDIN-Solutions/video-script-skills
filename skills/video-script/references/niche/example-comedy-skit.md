@@ -13,9 +13,10 @@ the viewer will send it to while writing the premise.
 
 | Loop part | Where it lives in an episode |
 | --- | --- |
-| Stakes + problem | Frame 1: the main character, in shock, says the concrete problem, with big hook text |
+| Visual hook | Made from this episode's idea (`../visual-hook.md`): an action that slowly reveals the scene, with big hook text |
+| Stakes + problem | The concrete problem lands when the reveal is complete |
 | 3 s surprise | Something new on screen at about 3 s, different every episode |
-| Big question | Open by 5-7 s, then a short title card |
+| Big question | Open when the reveal is complete, then a short title card |
 | Heightens | Each side character's signature move, one each |
 | Head fake | The turn: the real fix, or the twist (the helper caused it, or the old way wins) |
 | Button | The biggest reaction, then a hard cut to black |
@@ -60,7 +61,7 @@ When scripting:
 
 ## Checks for this niche (add to the scorecard)
 
-- The main character speaks the concrete problem in the first line. Mood lines come after.
+- The opening couldn't be used for another episode; the concrete problem is clear when it ends.
 - One situation, one or two side characters at most, 30-50 s with the end tag.
 - Every tool or product shown does what it really does. No real company or person mocked.
 - At most one famous film line per video, never a sound-alike voice.

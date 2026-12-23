@@ -4,10 +4,13 @@ Every short video runs on the same loop (`story-loop.md`): stakes, one big quest
 re-hooks, a payoff. What changes by format is the **engine**: the thing that makes each beat new.
 Pick the format first, then plan its engine in the beat sheet.
 
+Every format opens with a visual hook (`visual-hook.md`): an action made from this video's own idea that
+slowly reveals the scene. The **Hook** lines below say what is worth revealing in each format; they are not a template.
+
 ## Skit (characters, comedy)
 
 - **Engine:** the game of the scene, one funny pattern heightened three times (`comedy-craft.md`).
-- **Hook:** a character in the moment says the concrete problem, in shock or loud. Not a creator talking to camera.
+- **Hook:** the situation is uncovered by a character or the camera, then the concrete problem lands. He may talk to camera, but in character.
 - **Middle:** each heighten bigger; a reaction after each; open-loop lines come from characters, in the scene.
 - **End:** the button (biggest laugh), a hard cut, a short tag that rolls back into frame 1.
 - **Watch for:** two situations in one video, a character explaining the joke, every character reacting the same.
@@ -15,7 +18,7 @@ Pick the format first, then plan its engine in the beat sheet.
 ## Explainer / tutorial
 
 - **Engine:** value steps. Each step is a small payoff the viewer can use; the last is the biggest or most surprising.
-- **Hook:** the result first ("this took 10 seconds"), or the mistake the viewer is making right now.
+- **Hook:** the finished result or the broken thing, shown before anyone names it; then what it is, or the mistake behind it.
 - **Middle:** one step per beat, shown on screen, said in plain words. Number them only if there are 3 or fewer.
 - **Head fake:** the common belief vs what actually works.
 - **End:** the result again, done; one specific ask if any ("comment STEPS and I'll send the list").
@@ -24,7 +27,7 @@ Pick the format first, then plan its engine in the beat sheet.
 ## Talking head / opinion
 
 - **Engine:** the argument as a clue ladder: the claim, the proof, the "but", what it means for you.
-- **Hook:** a bold, specific claim or a question the viewer already has. The face and the text say it together.
+- **Hook:** an odd object, place or action in the frame, with text that makes them ask why; then the bold, specific claim lands.
 - **Middle:** cut or change framing every 2-3 s (punch-in, b-roll, text). One idea per sentence.
 - **End:** one line people quote, or a question they want to answer in the comments.
 - **Watch for:** greetings, "so today I want to talk about", reading a script flatly.
@@ -32,7 +35,7 @@ Pick the format first, then plan its engine in the beat sheet.
 ## News / update
 
 - **Engine:** what changed → why it matters to the viewer → proof → what to do now.
-- **Hook:** the emotion or the number of the news, not the headline word for word.
+- **Hook:** the emotion or the number of the news as a picture, not the headline word for word; then the news itself, clear.
 - **Middle:** the core fact stays in; only the order changes (clue, bigger clue, payoff).
 - **Check first:** the claim is still true today. A news premise that has gone stale is dropped, not patched.
 - **End:** what it means for the viewer, in one line.
@@ -41,7 +44,7 @@ Pick the format first, then plan its engine in the beat sheet.
 ## Product demo / ad
 
 - **Engine:** proof. Before → after, a counter, the real screen, a real customer's words (only if real).
-- **Hook:** the pain or the result, in the viewer's own words.
+- **Hook:** the pain or the result as a picture; then the problem, in the viewer's own words.
 - **Middle:** show, don't claim; each beat one feature tied to one pain.
 - **End:** one clear next step (link in bio, comment a word, visit the store).
 - **Rules:** disclose sponsorships and paid links. No made-up numbers, reviews or customers. Leave `{{...}}`.
